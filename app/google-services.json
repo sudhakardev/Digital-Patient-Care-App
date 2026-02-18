@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "224444582670",
+    "project_id": "hospital-72a1c",
+    "storage_bucket": "hospital-72a1c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:224444582670:android:3de9522a6728ffb940255f",
+        "android_client_info": {
+          "package_name": "com.example.hospital"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsXiVTNuGGbGVShkXVXI_1rSoJoS33BIU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
